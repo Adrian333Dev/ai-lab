@@ -1,0 +1,20 @@
+# --- Web framework for our API ---
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+
+# --- Core DL stack (version pins match our base image in Dockerfile) ---
+torch==2.3.1
+torchvision==0.18.1
+
+# --- Hugging Face Diffusers + friends (pipelines + model hub) ---
+diffusers==0.30.2
+transformers==4.44.2
+accelerate==0.33.0
+safetensors==0.4.4
+huggingface-hub==0.24.6
+
+# --- Utilities ---
+Pillow==10.4.0           # image handling
+opencv-python-headless==4.10.0.84
+numpy==1.26.4
+pydantic==2.8.2
